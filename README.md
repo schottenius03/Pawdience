@@ -1,29 +1,14 @@
 # 🐾 Pawdience
 
-**Course project:** Front‑end web project  
-**Description:** Static website built with HTML and CSS.
+**Project Overview:** A static web application designed as a responsive landing page showcasing pet information.  
+**Tech Stack:** HTML, CSS
 
 ## 📌 Overview
 
-Pawdience is a static website designed as a simple landing page showcasing pet information.  
-The site emphasizes clean layout and easy navigation using only HTML and CSS.
+Pawdience is a modern web platform focused on clean layout design and intuitive user navigation. Built entirely from scratch using vanilla HTML and CSS, the project demonstrates core frontend layout styling and visual content structure without relying on external frameworks.
 
-## 🛠️ Technologies Used
+## Features
 
-- HTML
-- CSS
-
-## 📄 Description
-
-The website includes:
-
-- A welcoming homepage with pet‑related visual content  
-- Navigation menu structure  
-- Image slideshow gallery  
-- Responsive layout suitable for informational use
-
-## 🎯 Key Takeaways
-
-- Front‑end development with HTML and CSS  
-- Simple design and layout structure  
-- Consistent styling and responsiveness
+* **Visual Experience:** A welcoming homepage featuring targeted media and an integrated slideshow gallery.
+* **Fluid Layout:** A clean navigation menu structure paired with a responsive design suitable for various screen sizes.
+* **Consistent Styling:** Unified design principles to ensure a professional and seamless visual presentation.
